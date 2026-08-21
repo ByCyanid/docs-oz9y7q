@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://docs-70vucs.date-me.pro/sitemap.xml
